@@ -13,10 +13,24 @@ file = open(Path(__file__).parent / "favourites-survey.csv")
 header = file.readline()
 print(header)
 
-# Get the firts line of data
-data = file.readline()
-print(data)
+# Initialize tallies
+cat_tally = 0
+dog_tally = 0
 
-# Split the data into a list
-datalist = data.strip().split(",")
-print(datalist)
+for line in file:
+  
+  # Split the data into a list
+  datalist = line.strip().split(",")
+
+  # Access the element of the list
+  # corresponding to pet
+  pet = datalist[3]
+
+  if "Cat" in pet:
+    cat_tally += 1
+  elif "Dog" in pet:
+    dog_tally += 1
+
+# Prints out tallies for cat and dog
+print("Cat people:", cat_tally)
+print("Dog people:", dog_tally)
