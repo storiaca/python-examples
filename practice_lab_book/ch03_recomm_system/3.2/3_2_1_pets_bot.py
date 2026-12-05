@@ -34,3 +34,18 @@ for line in file:
 # Prints out tallies for cat and dog
 print("Cat people:", cat_tally)
 print("Dog people:", dog_tally)
+
+# Using comparasion operators, make a
+# statement about the cat vs. dog result
+if cat_tally < dog_tally:
+  print("Dog lovers win!")
+elif cat_tally> dog_tally:
+  print("There are more cat people in the class!")
+elif cat_tally == dog_tally:
+  print("It's a tie")
+
+# A few other things you culd say
+if cat_tally < 1:
+  print("No one is a cat person!")
+elif 50 < cat_tally and cat_tally < dog_tally:
+  print("Lots of cat people, but not as manu as dogs!")
