@@ -51,7 +51,7 @@ elif 50 < cat_tally and cat_tally < dog_tally:
   print("Lots of cat people, but not as manu as dogs!")
 
 # Save results in file
-outfile = open(Path(__file__).parent / "favourites-results.tsv", "w")
+outfile = open(Path(__file__).parent / "favourites-results.csv", "w")
 outfile.write("Pet\tTally\n")
 outfile.write("Cats"+"\t"+str(cat_tally)+"\n")
 outfile.write("Dogs"+"\t"+str(dog_tally)+"\n")
