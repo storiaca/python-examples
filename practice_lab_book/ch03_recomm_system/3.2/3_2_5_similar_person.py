@@ -20,3 +20,30 @@ print(my_favourites)
 # and top score (0)
 top_friend = ""
 top_score = 0
+
+# Go throuhg each line of the file
+for person in file:
+   # Get their favourites
+   person_data = person.strip().split(",")
+   # All the elements after the person's name
+   person_favourites = person_data[2:]
+   person_name = person_data[1]
+
+   # Get similarity score
+   common_interest_tally = 0
+   # For each of my favourites things
+   # check if it's also in theirs
+   for favourite in my_favourites:
+      if favourite in person_favourites:
+         common_interest_tally += 1
+
+   # Check if their score is higher than
+   # the current top score
+   if common_interest_tally > top_score:
+     # If so, set the top friend name to them
+     top_friend = person_name
+     # and update the top score
+     top_score = common_interest_tally
+
+# Print the top friend
+print(top_friend, top_score)    
