@@ -20,6 +20,7 @@ print(my_favourites)
 # and top score (0)
 top_friend = ""
 top_score = 0
+top_friends = []
 
 # Go throuhg each line of the file
 for person in file:
@@ -45,5 +46,11 @@ for person in file:
      # and update the top score
      top_score = common_interest_tally
 
+   # If their score is above 2, add them
+   # to the list of top friends
+   if common_interest_tally > 2:
+     top_friends += [person_name]
+
 # Print the top friend
 print(top_friend, top_score)    
+print(top_friends)
